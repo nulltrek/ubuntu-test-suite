@@ -24,6 +24,8 @@ suites:
         prepare: |
           echo PREPARE
           $SPREAD_PATH/runners/gui-vm/setup.py
+        restore: |
+          $SPREAD_PATH/runners/gui-vm/cleanup.py
 
 include:
   - ../../../runners/gui-vm/

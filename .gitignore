@@ -1,5 +1,6 @@
 .dev/
 resources/
+.spread-reuse.*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
