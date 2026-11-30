@@ -12,7 +12,7 @@ backends:
           memory: 30G
           storage: 50G
           mount:
-            source: ./resources
+            source: ../../../resources/
             path: /workspace/resources
           char-devices:
             - /dev/kvm
